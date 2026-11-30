@@ -12,7 +12,7 @@ class Solution {
 public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
 
-        ListNode dummy(-1);
+        ListNode dummy;
         ListNode* curr = &dummy;
 
         while(list1 && list2){

@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0088-merge-sorted-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0202-happy-number) |
@@ -223,4 +225,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0992-subarrays-with-k-different-integers) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->

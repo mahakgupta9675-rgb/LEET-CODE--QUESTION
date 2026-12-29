@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0217-contains-duplicate) |
+| [0240-search-a-2d-matrix-ii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0560-subarray-sum-equals-k) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0209-minimum-size-subarray-sum) |
+| [0240-search-a-2d-matrix-ii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0240-search-a-2d-matrix-ii) |
 | [0704-binary-search](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1004-max-consecutive-ones-iii) |
 ## Dynamic Programming
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0191-number-of-1-bits) |
+| [0240-search-a-2d-matrix-ii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0240-search-a-2d-matrix-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0918-maximum-sum-circular-subarray) |
 ## Bit Manipulation
 |  |
@@ -232,4 +235,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->

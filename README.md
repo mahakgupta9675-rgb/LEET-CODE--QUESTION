@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0704-binary-search) |
+| [0867-transpose-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0867-transpose-matrix) |
 | [0904-fruit-into-baskets](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0867-transpose-matrix) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -236,4 +238,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0240-search-a-2d-matrix-ii) |
+| [0867-transpose-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->

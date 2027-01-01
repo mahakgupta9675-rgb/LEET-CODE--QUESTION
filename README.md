@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1572-matrix-diagonal-sum](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1572-matrix-diagonal-sum) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -242,4 +243,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0240-search-a-2d-matrix-ii) |
 | [0566-reshape-the-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/0867-transpose-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/mahakgupta9675-rgb/LEET-CODE--QUESTION/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
